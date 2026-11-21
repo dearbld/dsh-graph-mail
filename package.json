@@ -1,0 +1,26 @@
+{
+  "name": "dsh-graph-mail",
+  "version": "0.4.0",
+  "description": "Microsoft Graph mail tools for DSH — 20 tools: read/send/manage/drafts/settings/sent read-back, with cancellation, deadlines, per-session numbering, structured transaction receipts and a cross-process token lock",
+  "main": "index.cjs",
+  "type": "commonjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dearbld/dsh-graph-mail.git"
+  },
+  "keywords": ["dsh", "cordis", "plugin", "microsoft-graph", "email", "outlook", "mail", "agent", "tools"],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "files": [
+    "index.cjs",
+    "token-store.cjs",
+    "token-store.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.1.0"
+  }
+}
