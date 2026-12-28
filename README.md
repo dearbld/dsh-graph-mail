@@ -25,15 +25,29 @@ Design highlights:
 
 ## Install
 
+### From source (currently available)
+
+```bash
+dsh plugin --profile web add git+https://github.com/dearbld/dsh-graph-mail.git
+```
+
+The spec is the GitHub repository address. DSH runs pnpm in the profile directory to fetch the package from git and checks the package's bundle declaration.
+
+### From npm (not yet published)
+
 ```bash
 dsh plugin --profile web add dsh-graph-mail
 ```
+
+This package is not on npm yet; use the source install above. The command will work once the package is published to the npm registry.
 
 Or add it to your profile's `package.json` dependencies:
 
 ```json
 { "dependencies": { "dsh-graph-mail": "^0.4.0" } }
 ```
+
+The `package.json` form resolves the version from the npm registry, so it also only works after publication.
 
 The plugin registers under the name `dsh-graph-mail` and injects `tools`.
 
