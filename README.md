@@ -51,6 +51,22 @@ The `package.json` form resolves the version from the npm registry, so it also o
 
 The plugin registers under the name `dsh-graph-mail` and injects `tools`.
 
+### Manual mount required
+
+This package declares no `dsh.bundle.patch`, so installing it adds a plain dependency and does not activate the plugin by itself. Mount it in that profile's own patch layer, `~/.dsh/profiles/<profile>/cordis.patch.yml`:
+
+```yaml
+- insert:
+    - id: dsh-graph-mail
+      name: dsh-graph-mail
+```
+
+Restart the profile afterwards. On start the plugin writes one line to the log:
+
+```
+[dsh-graph-mail] Graph mail tools online (20 tools: ...)
+```
+
 ## Authentication
 
 The plugin reads OAuth tokens from a local JSON file (it does not run the login flow itself):
